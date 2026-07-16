@@ -18,6 +18,7 @@ Use the Task tool with these specialized subagents for appropriate tasks:
 
 ### Skills
 - **backend-api-test** skill: Use when writing or modifying tests in `tests/backend` directory with pytest and FastAPI TestClient
+- **sidebar-saas-redesign** skill: Use when asked to redesign the UI into a collapsible left-sidebar SaaS-style layout, convert the top nav to a sidebar, or introduce a CSS design-token system
 
 ### MCP Tools
 - **ALWAYS use GitHub MCP tools** (`mcp__github__*`) for ALL GitHub operations
