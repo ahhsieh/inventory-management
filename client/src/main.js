@@ -11,12 +11,12 @@ import Reports from './views/Reports.vue'
 const router = createRouter({
   history: createWebHistory(),
   routes: [
-    { path: '/', component: Dashboard },
-    { path: '/inventory', component: Inventory },
-    { path: '/orders', component: Orders },
-    { path: '/demand', component: Demand },
-    { path: '/spending', component: Spending },
-    { path: '/reports', component: Reports }
+    { path: '/', name: 'dashboard', component: Dashboard },
+    { path: '/inventory', name: 'inventory', component: Inventory },
+    { path: '/orders', name: 'orders', component: Orders },
+    { path: '/demand', name: 'demand', component: Demand },
+    { path: '/spending', name: 'spending', component: Spending },
+    { path: '/reports', name: 'reports', component: Reports }
   ]
 })
 
